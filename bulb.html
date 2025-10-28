@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Bulb</title>
+    <style>
+      btn {
+        padding: 5px;
+        border-radius: 50%;
+      }
+      #one:hover {
+        background-color: yellow;
+      }
+      #two:hover {
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <center>
+      <h1>Bulb Turn On/Turn Off</h1>
+      <img id="bulb" src="bulb light.jpg" alt="pic" height="200"> <br>
+      <br>
+      <br>
+      <button id="one" onclick="TurnON()">Turn ON</button>
+
+      <button id="two" onclick="TurnOff()">Turn Off</button>
+    </center>
+    <script>
+      function TurnON() {
+        document.getElementById("bulb").src = "bulb2.jpg";
+      }
+      function TurnOff() {
+        document.getElementById("bulb").src = "bulb light.jpg";
+      }
+    </script>
+  </body>
+</html>
